@@ -1,11 +1,13 @@
-import org.junit.Before;
-import org.junit.Test;
-import static org.junit.Assert.*;
+package com.cache;
+
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class LRUCacheTest {
     private LRUCache cache;
 
-    @Before
+    @BeforeEach
     public void setUp() {
         cache = new LRUCache(2); // capacity of 2
     }

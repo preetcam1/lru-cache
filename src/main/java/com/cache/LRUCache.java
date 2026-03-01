@@ -1,3 +1,5 @@
+package com.cache;
+
 import java.util.HashMap;
 
 public class LRUCache {
