@@ -1,17 +1,17 @@
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-import static org.junit.jupiter.api.Assertions.*;
+import org.junit.Before;
+import org.junit.Test;
+import static org.junit.Assert.*;
 
-class LRUCacheTest {
+public class LRUCacheTest {
     private LRUCache cache;
 
-    @BeforeEach
-    void setUp() {
+    @Before
+    public void setUp() {
         cache = new LRUCache(2); // capacity of 2
     }
 
     @Test
-    void testPutAndGet() {
+    public void testPutAndGet() {
         cache.put(1, 1);
         cache.put(2, 2);
         assertEquals(1, cache.get(1)); // returns 1
@@ -19,7 +19,7 @@ class LRUCacheTest {
     }
 
     @Test
-    void testEviction() {
+    public void testEviction() {
         cache.put(1, 1);
         cache.put(2, 2);
         cache.put(3, 3); // evicts key 1
@@ -29,7 +29,7 @@ class LRUCacheTest {
     }
 
     @Test
-    void testUpdateValue() {
+    public void testUpdateValue() {
         cache.put(1, 1);
         cache.put(2, 2);
         cache.put(1, 10); // update key 1
@@ -38,7 +38,7 @@ class LRUCacheTest {
     }
 
     @Test
-    void testOrderOfAccess() {
+    public void testOrderOfAccess() {
         cache.put(1, 1);
         cache.put(2, 2);
         cache.get(1); // access key 1
