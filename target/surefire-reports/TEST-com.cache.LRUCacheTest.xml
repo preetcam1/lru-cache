@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="com.cache.LRUCacheTest" time="0.01" tests="4" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="com.cache.LRUCacheTest" time="0.009" tests="4" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -12,7 +12,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="/Users/kamalpreetkaur/.jdk/jdk-21.0.8/jdk-21.0.8+9/Contents/Home/lib"/>
-    <property name="sun.java.command" value="/Users/kamalpreetkaur/Documents/Projects/lru-cache/target/surefire/surefirebooter14857301035258744179.jar /Users/kamalpreetkaur/Documents/Projects/lru-cache/target/surefire 2026-03-01T07-10-19_777-jvmRun1 surefire11909944850001884629tmp surefire_017293795522234432048tmp"/>
+    <property name="sun.java.command" value="/Users/kamalpreetkaur/Documents/Projects/lru-cache/target/surefire/surefirebooter16120850285579300327.jar /Users/kamalpreetkaur/Documents/Projects/lru-cache/target/surefire 2026-03-01T07-12-26_761-jvmRun1 surefire4194009792746165012tmp surefire_010931789920366689906tmp"/>
     <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/Users/kamalpreetkaur/Documents/Projects/lru-cache/target/test-classes:/Users/kamalpreetkaur/Documents/Projects/lru-cache/target/classes:/Users/kamalpreetkaur/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3.jar:/Users/kamalpreetkaur/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/Users/kamalpreetkaur/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar:/Users/kamalpreetkaur/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/kamalpreetkaur/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3.jar:/Users/kamalpreetkaur/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar:/Users/kamalpreetkaur/.m2/repository/org/junit/platform/junit-platform-launcher/1.9.3/junit-platform-launcher-1.9.3.jar:"/>
@@ -29,7 +29,7 @@
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="apple.awt.application.name" value="ForkedBooter"/>
-    <property name="surefire.real.class.path" value="/Users/kamalpreetkaur/Documents/Projects/lru-cache/target/surefire/surefirebooter14857301035258744179.jar"/>
+    <property name="surefire.real.class.path" value="/Users/kamalpreetkaur/Documents/Projects/lru-cache/target/surefire/surefirebooter16120850285579300327.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
     <property name="java.runtime.version" value="21.0.8+9-LTS"/>
@@ -58,8 +58,8 @@
     <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="testUpdateValue" classname="com.cache.LRUCacheTest" time="0.006"/>
-  <testcase name="testPutAndGet" classname="com.cache.LRUCacheTest" time="0"/>
-  <testcase name="testEviction" classname="com.cache.LRUCacheTest" time="0.001"/>
+  <testcase name="testUpdateValue" classname="com.cache.LRUCacheTest" time="0.005"/>
+  <testcase name="testPutAndGet" classname="com.cache.LRUCacheTest" time="0.001"/>
+  <testcase name="testEviction" classname="com.cache.LRUCacheTest" time="0"/>
   <testcase name="testOrderOfAccess" classname="com.cache.LRUCacheTest" time="0.001"/>
 </testsuite>
